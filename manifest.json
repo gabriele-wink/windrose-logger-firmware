@@ -1,0 +1,31 @@
+{
+  "name": "windrose-logger",
+  "version": "1.0.0",
+  "chip": "esp32s3",
+  "parts": [
+    {
+      "file": "bin/bootloader.bin",
+      "offset": 0,
+      "size": 15104,
+      "sha256": "1776e4dd896a69d0a5c2e79957b0e2a88aa4129b1381d6478683515a1f6af343"
+    },
+    {
+      "file": "bin/partitions.bin",
+      "offset": 32768,
+      "size": 3072,
+      "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+    },
+    {
+      "file": "bin/boot_app0.bin",
+      "offset": 57344,
+      "size": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "file": "bin/windrose-logger.bin",
+      "offset": 65536,
+      "size": 892224,
+      "sha256": "5ef830c43bd39e1f6669fa6749d4aabe6c330cf4d6986e9e8e80203a12737f20"
+    }
+  ]
+}
