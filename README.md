@@ -24,6 +24,12 @@ Con una scheda FAT32 o exFAT il datalogger scrive nella cartella `WindRose`, sen
 
 Unità: °C, km/h, mm. Serve l'ora, presa dalla rete all'accensione: finché non arriva non si scrive nulla. Spegni il datalogger prima di estrarre la scheda.
 
+## Leggere la microSD dal computer (dalla 1.2.0)
+
+Collega il cavo USB e premi USER due volte, con due pressioni brevi. Dopo qualche secondo compare il disco «WindRose Logger microSD», in sola lettura. La velocità è di circa 0,7 MB al secondo: per molti dati conviene un lettore di schede.
+
+Per finire usa «Espelli» sul computer, oppure premi di nuovo USER due volte. Finché il disco è aperto, l'app Windrose Diagnostica non vede il datalogger. La ricezione e gli invii continuano. Le righe da salvare aspettano in memoria e si scrivono alla chiusura: al massimo due ore circa, e si perdono se manca la corrente. Se il computer segnala errori di lettura, chiudi il disco e riaprilo.
+
 ## Licenze
 
 Il firmware usa [SdFat](https://github.com/greiman/SdFat) di Bill Greiman (licenza MIT, testo in `LICENSES`) e Arduino core per ESP32 di Espressif (LGPL 2.1).

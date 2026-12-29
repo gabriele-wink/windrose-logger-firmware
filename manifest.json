@@ -1,6 +1,6 @@
 {
   "name": "windrose-logger",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "chip": "esp32s3",
   "parts": [
     {
@@ -24,8 +24,8 @@
     {
       "file": "bin/windrose-logger.bin",
       "offset": 65536,
-      "size": 950528,
-      "sha256": "19875c4f6e7a5047340d3e424813ae7986f66b332dac6c9153833260f2d10bd9"
+      "size": 981632,
+      "sha256": "63539d9deb146b911402456431c49bc89a195b977986b7db99ca11895ca5a7f6"
     }
   ]
 }
